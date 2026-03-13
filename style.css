@@ -6,8 +6,8 @@
 
 body {
     font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-    background-color: #fef7f0; /* теплый кремовый фон */
-    color: #3b2623; /* темный шоколадный - основной текст */
+    background-color: #fef7f0;
+    color: #3b2623;
     line-height: 1.4;
 }
 
@@ -17,14 +17,13 @@ body {
     background-color: #fef7f0;
 }
 
-/* Шапка */
 .header {
     position: absolute;
     top: 0;
     left: 0;
     right: 0;
     z-index: 1000;
-    background-color: rgba(59, 38, 35, 0.8); /* темный шоколадный с прозрачностью */
+    background-color: rgba(59, 38, 35, 0.8);
     padding: 15px 40px;
     width: 100%;
 }
@@ -99,7 +98,7 @@ body {
 }
 
 .header__contacts-top a {
-    color: #ffb054; /* персиковый */
+    color: #ffb054;
     text-decoration: none;
     font-weight: 600;
     font-size: 16px;
@@ -121,10 +120,9 @@ body {
 }
 
 .social-link svg path {
-    fill: #ffb054; /* персиковый для иконки VK */
+    fill: #ffb054;
 }
 
-/* ===== БУРГЕР-МЕНЮ ===== */
 .burger-menu {
     display: none;
     margin-left: 0;
@@ -167,7 +165,6 @@ body {
     transform: rotate(-45deg) translate(7px, -7px);
 }
 
-/* Мобильное меню */
 .mobile-menu {
     position: fixed;
     top: 0;
@@ -193,14 +190,13 @@ body {
     min-height: 100vh;
 }
 
-/* Крестик справа */
 .mobile-menu__close-wrapper {
     display: flex;
     justify-content: flex-end;
     align-items: center;
     width: 552px;
     height: 64px;
-    background-color: rgba(255, 176, 84, 0.7); /* персиковый с прозрачностью 70% */
+    background-color: rgba(255, 176, 84, 0.7);
     padding: 15px 30px;
     margin-bottom: 30px;
     box-sizing: border-box;
@@ -224,7 +220,6 @@ body {
     opacity: 0.8;
 }
 
-/* Логотип по центру */
 .mobile-menu__logo-wrapper {
     display: flex;
     justify-content: center;
@@ -238,7 +233,6 @@ body {
     letter-spacing: 1px;
 }
 
-/* Пункты меню по центру */
 .mobile-menu__list {
     list-style: none;
     padding: 0;
@@ -266,7 +260,6 @@ body {
     opacity: 0.8;
 }
 
-/* Контакты по центру */
 .mobile-menu__contacts {
     text-align: center;
     color: #ffffff;
@@ -317,7 +310,6 @@ body {
     display: block;
 }
 
-/* Стили для кнопки закрытия */
 .mobile-menu__close {
     margin-left: auto;
     background: transparent;
@@ -344,7 +336,6 @@ body {
     border-radius: 3px;
 }
 
-/* Крестик показывается только когда меню открыто */
 .mobile-menu.active .mobile-menu__close span:nth-child(1) {
     transform: rotate(45deg) translate(6px, 6px);
 }
@@ -357,7 +348,6 @@ body {
     transform: rotate(-45deg) translate(7px, -7px);
 }
 
-/* Hero секция */
 .hero {
     position: relative;
     width: 100%;
@@ -411,7 +401,7 @@ body {
 .hero__title span {
     font-weight: 700;
     display: block;
-    color: #ffb054; /* персиковый акцент */
+    color: #ffb054;
     font-size: 82px;
 }
 
@@ -425,7 +415,7 @@ body {
 .hero__btn {
     display: inline-block;
     padding: 15px 40px;
-    border: 2px solid #ffb054; /* персиковый */
+    border: 2px solid #ffb054;
     color: #ffb054;
     text-decoration: none;
     text-transform: uppercase;
@@ -480,10 +470,9 @@ body {
     }
 }
 
-/* Блок 2: Мероприятия */
 .events-section {
     width: 100%;
-    background-color: #fff1e0; /* теплый персиковый фон */
+    background-color: #fff1e0;
     padding: 40px 0;
     display: flex;
     justify-content: center;
@@ -532,7 +521,6 @@ body {
     object-fit: cover;
 }
 
-/* Адаптация для мобильных */
 @media screen and (max-width: 768px) {
     .events-section__video-container {
         width: calc(100% - 30px);
@@ -616,7 +604,7 @@ body {
 
 .events-section__title strong {
     font-weight: 700;
-    color: #ffb054; /* персиковый акцент */
+    color: #ffb054;
 }
 
 .events-section__descr {
@@ -628,7 +616,7 @@ body {
 .events-section__btn {
     display: inline-block;
     padding: 16px 50px;
-    background-color: #ffb054; /* персиковый */
+    background-color: #ffb054;
     color: #3b2623;
     text-decoration: none;
     text-transform: uppercase;
@@ -640,11 +628,10 @@ body {
 }
 
 .events-section__btn:hover {
-    background-color: #fb9fac; /* розовый */
+    background-color: #fb9fac;
     color: #3b2623;
 }
 
-/* Блок 3: О нас */
 .about-block {
     width: 100%;
     padding: 105px 0 45px;
@@ -726,7 +713,7 @@ body {
     font-size: 16px;
     line-height: 1.5;
     text-align: center;
-    color: #5d3e38; /* светлее основного */
+    color: #5d3e38;
     max-width: 400px;
     margin: 0 auto 25px auto;
     width: 100%;
@@ -735,7 +722,7 @@ body {
 .about-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -749,11 +736,10 @@ body {
     width: 100%;
 }
 
-/* Блок 4: Концепция */
 .concept-block {
     width: 100%;
     padding: 45px 0 45px;
-    background-color: #fff1e0; /* теплый персиковый фон */
+    background-color: #fff1e0;
     font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     box-sizing: border-box;
 }
@@ -807,7 +793,7 @@ body {
 .concept-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -835,7 +821,6 @@ body {
     display: block;
 }
 
-/* Блок 5: Философия */
 .philosophy-block {
     width: 100%;
     padding: 45px 0 90px;
@@ -911,7 +896,7 @@ body {
 .philosophy-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -926,7 +911,6 @@ body {
     text-align: center;
 }
 
-/* Блок 6: Атмосфера */
 .atmosphere-block {
     position: relative;
     width: 100%;
@@ -1026,7 +1010,7 @@ body {
 .atmosphere-divider {
     width: 60px;
     height: 2px;
-    background-color: #ffb054; /* персиковый */
+    background-color: #ffb054;
 }
 
 .atmosphere__descr {
@@ -1044,7 +1028,6 @@ body {
     height: 30px;
 }
 
-/* Блок 7: Интерьер (заголовок) */
 .interior-title-block {
     width: 100%;
     padding: 60px 0 15px;
@@ -1068,7 +1051,6 @@ body {
     margin: 0;
 }
 
-/* Блок 7: Интерьер (слайдер) */
 .interior-slider-block {
     width: 100%;
     padding: 30px 0 45px;
@@ -1161,7 +1143,7 @@ body {
     position: absolute;
     width: 44px;
     height: 44px;
-    background-color: rgba(255, 176, 84, 0.9); /* персиковый */
+    background-color: rgba(255, 176, 84, 0.9);
     border: none;
     border-radius: 50%;
     cursor: pointer;
@@ -1176,7 +1158,7 @@ body {
 }
 
 .interior-slds__arrow:hover {
-    background-color: #fb9fac; /* розовый */
+    background-color: #fb9fac;
 }
 
 .interior-slds__arrow-left {
@@ -1208,7 +1190,7 @@ body {
 .interior-slds__arrow-body svg {
     width: 9px;
     height: 17px;
-    stroke: #3b2623; /* темный шоколадный */
+    stroke: #3b2623;
     fill: none;
 }
 
@@ -1236,7 +1218,7 @@ body {
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     border: none;
     padding: 0;
     cursor: pointer;
@@ -1244,14 +1226,13 @@ body {
 }
 
 .interior-slds__bullet:hover {
-    background-color: #ffb054; /* персиковый */
+    background-color: #ffb054;
 }
 
 .interior-slds__bullet-active {
-    background-color: #3b2623; /* темный шоколадный */
+    background-color: #3b2623;
 }
 
-/* Блок 8: События (заголовок) */
 .events-title-block {
     width: 100%;
     padding: 80px 0 40px;
@@ -1284,7 +1265,6 @@ body {
     opacity: 0.9;
 }
 
-/* Карточки событий */
 .event-block,
 .event-block-reverse {
     padding: 30px 0 !important;
@@ -1305,7 +1285,6 @@ body {
     min-height: 340px;
 }
 
-/* Вариант с изображением слева */
 .event-wrapper {
     max-width: 1200px;
     margin: 0 auto;
@@ -1354,7 +1333,7 @@ body {
 .event-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -1368,7 +1347,6 @@ body {
     width: 100%;
 }
 
-/* Вариант с изображением справа */
 .event-container-reverse {
     max-width: 1200px;
     margin: 0 auto;
@@ -1418,7 +1396,7 @@ body {
 .event-divider-reverse {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -1446,11 +1424,10 @@ body {
     display: block;
 }
 
-/* Блок 9: Подарочный сертификат */
 .certificate-block {
     width: 100%;
     padding: 75px 20px;
-    background-color: #fff1e0; /* теплый персиковый фон */
+    background-color: #fff1e0;
     font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     position: relative;
     overflow: hidden;
@@ -1507,7 +1484,6 @@ body {
     letter-spacing: 1px;
 }
 
-/* Блок 10: Отзывы */
 .review-block {
     width: 100%;
     position: relative;
@@ -1564,7 +1540,7 @@ body {
 .review-divider {
     width: 60px;
     height: 2px;
-    background-color: #ffb054; /* персиковый */
+    background-color: #ffb054;
     margin: 0 auto 40px;
     opacity: 0.8;
 }
@@ -1581,7 +1557,7 @@ body {
     width: 100%;
     max-width: 380px;
     padding: 16px 30px;
-    background-color: #ffb054; /* персиковый */
+    background-color: #ffb054;
     color: #3b2623;
     text-decoration: none;
     font-size: 16px;
@@ -1597,16 +1573,15 @@ body {
 }
 
 .review-btn:hover {
-    background-color: #fb9fac; /* розовый */
+    background-color: #fb9fac;
     transform: translateY(-2px);
     box-shadow: 0 5px 15px rgba(0,0,0,0.2);
 }
 
-/* Блок 11: Футер */
 .footer-block {
     width: 100%;
     padding: 60px 20px;
-    background-color: #3b2623; /* темный шоколадный */
+    background-color: #3b2623;
     color: #ffffff;
     font-size: 14px;
     line-height: 1.6;
@@ -1627,17 +1602,16 @@ body {
 }
 
 .footer-link {
-    color: #b9e0cd; /* мятный */
+    color: #b9e0cd;
     text-decoration: none;
     transition: color 0.3s;
 }
 
 .footer-link:hover {
-    color: #ffb054; /* персиковый */
+    color: #ffb054;
     text-decoration: underline;
 }
 
-/* Кнопка "Наверх" */
 .scroll-top-btn {
     position: fixed;
     bottom: 20px;
@@ -1661,32 +1635,31 @@ body {
 }
 
 .scroll-top-btn svg rect {
-    fill: #ffb054; /* персиковый */
+    fill: #ffb054;
     fill-opacity: 0.9;
     transition: fill 0.3s;
 }
 
 .scroll-top-btn:hover svg rect {
-    fill: #fb9fac; /* розовый */
+    fill: #fb9fac;
     fill-opacity: 1;
 }
 
 .scroll-top-btn svg path {
-    stroke: #3b2623; /* темный шоколадный */
+    stroke: #3b2623;
 }
 
 .scroll-top-btn:hover svg path {
     stroke: #3b2623;
 }
 
-/* Модальное окно для увеличения фото */
 .modal-overlay {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(59, 38, 35, 0.95); /* темный шоколадный */
+    background: rgba(59, 38, 35, 0.95);
     z-index: 10000;
     display: flex;
     align-items: center;
@@ -1729,9 +1702,6 @@ body {
     }
 }
 
-/* ===== АДАПТАЦИЯ ПОД МОБИЛЬНЫЕ УСТРОЙСТВА ===== */
-
-/* Планшеты (до 1024px) */
 @media screen and (max-width: 1024px) {
     .about-container,
     .concept-container,
@@ -1812,15 +1782,12 @@ body {
     }
 }
 
-/* Мобильные устройства (до 768px) */
 @media screen and (max-width: 768px) {
     
-    /* Десктопная навигация скрыта */
     .desktop-nav {
         display: none;
     }
     
-    /* Контакты и соцсети в шапке скрыты */
     .header__contacts {
         display: none;
     }
@@ -1829,7 +1796,6 @@ body {
         display: none;
     }
     
-    /* Бургер виден */
     .burger-menu {
         display: block;
         margin-left: auto;
@@ -1850,7 +1816,6 @@ body {
         display: block;
     }
     
-    /* Hero */
     .hero__title {
         font-size: 42px;
     }
@@ -1872,7 +1837,6 @@ body {
         background-attachment: scroll;
     }
     
-    /* Видеоблок/изображение */
     .events-section {
         padding: 30px 0;
     }
@@ -1896,7 +1860,6 @@ body {
         font-size: 12px;
     }
     
-    /* Блоки с картинками и текстом - важная часть для мобильных */
     .about-block,
     .concept-block,
     .philosophy-block {
@@ -1976,7 +1939,6 @@ body {
         max-width: 100%;
     }
     
-    /* Текст всегда по центру на мобильных */
     .about-content,
     .concept-content,
     .philosophy-content,
@@ -2007,7 +1969,6 @@ body {
         font-size: 16px;
     }
     
-    /* Атмосфера */
     .atmosphere-block {
         height: 500px;
         background-attachment: scroll;
@@ -2025,7 +1986,6 @@ body {
         font-size: 16px;
     }
     
-    /* Интерьер */
     .interior-title {
         font-size: 48px;
     }
@@ -2068,7 +2028,6 @@ body {
         display: flex;
     }
     
-    /* События */
     .events-title-block {
         padding: 60px 0 30px;
     }
@@ -2095,7 +2054,6 @@ body {
         margin: 0 auto;
     }
     
-    /* Сертификат */
     .certificate-block {
         padding: 50px 20px;
     }
@@ -2133,7 +2091,6 @@ body {
         font-size: 24px;
     }
     
-    /* Отзывы */
     .review-bg {
         background-position: center;
         min-height: 400px;
@@ -2152,13 +2109,11 @@ body {
         padding: 14px 20px;
     }
     
-    /* Футер */
     .footer-block {
         padding: 40px 20px;
         font-size: 13px;
     }
     
-    /* Кнопка наверх скрыта на мобильных */
     .scroll-top-btn {
         display: none;
     }
@@ -2175,7 +2130,6 @@ body {
     }
 }
 
-/* Маленькие мобильные (до 480px) */
 @media screen and (max-width: 480px) {
     
     .hero__title {
@@ -2268,12 +2222,11 @@ body {
     }
 }
 
-/* ===== СТРАНИЦА МЕНЮ ===== */
 .menu-cover-outer {
     padding: 10px;
     background-color: #fef7f0;
 }
-/* Дополнительные стили для карточек меню */
+
 .menu-catalog-weight {
     font-weight: 600;
     color: #3b2623;
@@ -2286,11 +2239,10 @@ body {
     font-size: 13px;
     line-height: 1.5;
     margin-bottom: 10px;
-    font-style: italic; /* можно сделать курсивом для красоты */
+    font-style: italic;
     opacity: 0.9;
 }
 
-/* Если хотите разделительную линию */
 .menu-catalog-desc::before {
     content: '';
     display: block;
@@ -2362,7 +2314,6 @@ body {
     line-height: 1.2;
 }
 
-/* Вкладки верхнего уровня */
 .menu-main-tabs-block {
     width: 100%;
     padding: 45px 20px 30px;
@@ -2382,7 +2333,7 @@ body {
     display: inline-block;
     padding: 14px 40px;
     background-color: transparent;
-    border: 2px solid #ffb054; /* персиковый */
+    border: 2px solid #ffb054;
     color: #ffb054;
     text-decoration: none;
     font-size: 16px;
@@ -2406,7 +2357,6 @@ body {
     border-color: #ffb054;
 }
 
-/* Заголовок "ОСНОВНОЕ МЕНЮ" */
 .menu-main-title-block {
     width: 100%;
     padding: 60px 20px 40px;
@@ -2431,7 +2381,7 @@ body {
 
 .menu-main-heading-green {
     display: block;
-    color: #ffb054; /* персиковый */
+    color: #ffb054;
     font-weight: 400;
 }
 
@@ -2441,7 +2391,6 @@ body {
     font-weight: 400;
 }
 
-/* Дисклеймер */
 .menu-disclaimer-block {
     width: 100%;
     padding: 0 20px 30px;
@@ -2461,7 +2410,6 @@ body {
     font-weight: 400;
 }
 
-/* Каталог меню */
 .menu-catalog-block {
     width: 100%;
     padding: 30px 20px 60px;
@@ -2495,12 +2443,12 @@ body {
 }
 
 .menu-catalog-cat:hover {
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     color: #3b2623;
 }
 
 .menu-catalog-cat.active {
-    background-color: #ffb054; /* персиковый */
+    background-color: #ffb054;
     color: #3b2623;
 }
 
@@ -2539,7 +2487,7 @@ body {
 .menu-catalog-img {
     width: 100%;
     height: 100%;
-    background-size: cover;  /* Покрывает всю область */
+    background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     transition: transform 0.3s ease;
@@ -2571,7 +2519,7 @@ body {
 .menu-catalog-price {
     font-size: 20px;
     font-weight: 600;
-    color: #ffb054; /* персиковый */
+    color: #ffb054;
 }
 
 .menu-catalog-loadmore {
@@ -2581,7 +2529,7 @@ body {
 .menu-catalog-loadmore-btn {
     display: inline-block;
     padding: 14px 50px;
-    background-color: #ffb054; /* персиковый */
+    background-color: #ffb054;
     color: #3b2623;
     border: none;
     border-radius: 5px;
@@ -2593,10 +2541,9 @@ body {
 }
 
 .menu-catalog-loadmore-btn:hover {
-    background-color: #fb9fac; /* розовый */
+    background-color: #fb9fac;
 }
 
-/* Адаптация меню */
 @media screen and (max-width: 1024px) {
     .menu-catalog-grid {
         grid-template-columns: repeat(3, 1fr);
@@ -2679,8 +2626,6 @@ body {
     display: block;
 }
 
-/* ===== СТРАНИЦА БАНКЕТЫ ===== */
-/* Блок 1: Hero с изображением */
 .banquet-hero {
     position: relative;
     width: 100%;
@@ -2799,7 +2744,6 @@ body {
     opacity: 1;
 }
 
-/* Адаптация банкетного hero */
 @media screen and (max-width: 1024px) {
     .banquet-hero__title {
         font-size: 60px;
@@ -2842,7 +2786,6 @@ body {
     }
 }
 
-/* Блок 2: Заголовок с описанием */
 .banquet-title-block {
     width: 100%;
     padding: 105px 0 30px;
@@ -2873,7 +2816,6 @@ body {
     display: none;
 }
 
-/* Блок 3: Интерьер с видом */
 .banquet-interior-block {
     width: 100%;
     padding: 45px 0;
@@ -2951,7 +2893,7 @@ body {
 .banquet-interior-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -2965,7 +2907,6 @@ body {
     text-align: justify;
 }
 
-/* Адаптация */
 @media screen and (max-width: 1024px) {
     .banquet-interior-image-col {
         flex: 0 0 400px;
@@ -3031,7 +2972,6 @@ body {
     }
 }
 
-/* Блок 4: Любой формат мероприятия */
 .banquet-format-block {
     width: 100%;
     padding: 45px 0;
@@ -3096,7 +3036,7 @@ body {
 .banquet-format-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -3125,7 +3065,6 @@ body {
     border-radius: 40px;
 }
 
-/* Адаптация */
 @media screen and (max-width: 1024px) {
     .banquet-format-text-col {
         flex: 0 0 400px;
@@ -3188,7 +3127,6 @@ body {
     }
 }
 
-/* Блок 5: Даже на вашей площадке */
 .banquet-catering-block {
     width: 100%;
     padding: 30px 0 30px;
@@ -3266,7 +3204,7 @@ body {
 .banquet-catering-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -3280,7 +3218,6 @@ body {
     text-align: justify;
 }
 
-/* Адаптация */
 @media screen and (max-width: 1024px) {
     .banquet-catering-image-col {
         flex: 0 0 400px;
@@ -3346,7 +3283,6 @@ body {
     }
 }
 
-/* Блок 6: Сопровождение */
 .banquet-service-block {
     width: 100%;
     padding: 30px 0 30px;
@@ -3411,7 +3347,7 @@ body {
 .banquet-service-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -3440,7 +3376,6 @@ body {
     border-radius: 40px;
 }
 
-/* Адаптация */
 @media screen and (max-width: 1024px) {
     .banquet-service-text-col {
         flex: 0 0 400px;
@@ -3503,7 +3438,6 @@ body {
     }
 }
 
-/* Блок 7: А как же изюминка */
 .banquet-highlight-block {
     width: 100%;
     padding: 30px 0 30px;
@@ -3581,7 +3515,7 @@ body {
 .banquet-highlight-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -3595,7 +3529,6 @@ body {
     text-align: justify;
 }
 
-/* Адаптация */
 @media screen and (max-width: 1024px) {
     .banquet-highlight-image-col {
         flex: 0 0 400px;
@@ -3661,7 +3594,6 @@ body {
     }
 }
 
-/* Блок 8: Всё, что необходимо */
 .banquet-necessities-block {
     width: 100%;
     padding: 30px 0 45px;
@@ -3726,7 +3658,7 @@ body {
 .banquet-necessities-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 auto 25px;
 }
 
@@ -3755,7 +3687,6 @@ body {
     border-radius: 40px;
 }
 
-/* Адаптация */
 @media screen and (max-width: 1024px) {
     .banquet-necessities-text-col {
         flex: 0 0 400px;
@@ -3818,11 +3749,10 @@ body {
     }
 }
 
-/* Блок 9: Свяжитесь с менеджером */
 .banquet-contact-block {
     width: 100%;
     padding: 75px 20px 150px;
-    background-color: #fff1e0; /* теплый персиковый фон */
+    background-color: #fff1e0;
     font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     box-sizing: border-box;
 }
@@ -3882,7 +3812,7 @@ body {
     align-items: center;
     justify-content: center;
     padding: 18px 50px;
-    background-color: #ffb054; /* персиковый */
+    background-color: #ffb054;
     color: #3b2623;
     text-decoration: none;
     font-size: 16px;
@@ -3896,10 +3826,9 @@ body {
 }
 
 .banquet-contact-btn:hover {
-    background-color: #fb9fac; /* розовый */
+    background-color: #fb9fac;
 }
 
-/* Адаптация */
 @media screen and (max-width: 1024px) {
     .banquet-contact-col {
         width: 83.33333%;
@@ -3962,7 +3891,6 @@ body {
     }
 }
 
-/* Универсальный центрированный контейнер */
 .banquet-wrapper {
     max-width: 1200px;
     margin: 0 auto !important;
@@ -3971,7 +3899,6 @@ body {
     box-sizing: border-box;
 }
 
-/* ===== АНИМАЦИЯ ПОЯВЛЕНИЯ ПРИ СКРОЛЛЕ ===== */
 .animate-on-scroll {
     opacity: 0;
     transform: translateY(30px);
@@ -3989,8 +3916,6 @@ body {
 .delay-4 { transition-delay: 0.4s; }
 .delay-5 { transition-delay: 0.5s; }
 
-/* ===== СТРАНИЦА ЛОЯЛЬНОСТИ ===== */
-/* Блок 1: Hero */
 .loyalty-hero-outer {
     padding: 10px;
     background-color: #fef7f0;
@@ -4093,7 +4018,6 @@ body {
     opacity: 0.8;
 }
 
-/* Адаптация */
 @media screen and (max-width: 1024px) {
     .loyalty-hero__title {
         font-size: 60px;
@@ -4118,11 +4042,10 @@ body {
     }
 }
 
-/* Блок 2: Карточка программы */
 .loyalty-program-block {
     width: 100%;
     padding: 75px 0 75px;
-    background-color: #fff1e0; /* теплый персиковый фон */
+    background-color: #fff1e0;
     font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
     box-sizing: border-box;
 }
@@ -4213,7 +4136,7 @@ body {
 .loyalty-program-divider {
     width: 60px;
     height: 2px;
-    background-color: #b9e0cd; /* мятный */
+    background-color: #b9e0cd;
     margin: 0 0 25px 0;
     opacity: 0.8;
 }
@@ -4227,7 +4150,7 @@ body {
 
 .loyalty-program-descr strong {
     font-weight: 700;
-    color: #ffb054; /* персиковый */
+    color: #ffb054;
 }
 
 .loyalty-program-descr span {
@@ -4239,7 +4162,7 @@ body {
     align-items: center;
     justify-content: center;
     padding: 16px 40px;
-    background-color: #ffb054; /* персиковый */
+    background-color: #ffb054;
     color: #3b2623;
     text-decoration: none;
     font-size: 16px;
@@ -4252,10 +4175,9 @@ body {
 }
 
 .loyalty-program-btn:hover {
-    background-color: #fb9fac; /* розовый */
+    background-color: #fb9fac;
 }
 
-/* Адаптация */
 @media screen and (max-width: 1024px) {
     .loyalty-program-text-col {
         margin-left: -100px;
@@ -4330,7 +4252,6 @@ body {
     }
 }
 
-/* Блок 3: Текстовый блок на темном фоне */
 .loyalty-features-block {
     width: 100%;
     padding: 0;
@@ -4417,7 +4338,7 @@ body {
 .loyalty-features__descr strong {
     font-weight: 700;
     display: inline-block;
-    color: #ffb054; /* персиковый акцент */
+    color: #ffb054;
 }
 
 .loyalty-features__text {
@@ -4426,7 +4347,6 @@ body {
     text-align: center;
 }
 
-/* Адаптация */
 @media screen and (max-width: 1024px) {
     .loyalty-features-cover {
         height: calc(100vh - 10px);

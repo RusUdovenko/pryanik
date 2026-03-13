@@ -1,4 +1,3 @@
-// ПРОСТОЙ СЛАЙДЕР - НАЧИНАЕТСЯ С ПЕРВОГО СЛАЙДА
 document.addEventListener('DOMContentLoaded', function() {
     
     var track = document.querySelector('.interior-slds__items-wrapper');
@@ -135,7 +134,6 @@ document.addEventListener('DOMContentLoaded', function() {
     centerActiveSlide();
 });
 
-// Увеличение изображений в слайдере
 document.addEventListener('DOMContentLoaded', function() {
     const slides = document.querySelectorAll('.interior-slds__item');
     
@@ -183,7 +181,6 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-// Бургер-меню
 document.addEventListener('DOMContentLoaded', function() {
     const burgerButton = document.querySelector('.burger-button');
     const mobileMenu = document.querySelector('.mobile-menu');
@@ -223,7 +220,6 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-// Плавная прокрутка для якорей
 document.addEventListener('DOMContentLoaded', function() {
     const links = document.querySelectorAll('a[href^="#"]');
     
@@ -244,7 +240,6 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-// ПЕРЕКЛЮЧЕНИЕ ВКЛАДОК МЕНЮ (Основное меню, Детское меню, Банкетное меню)
 document.addEventListener('DOMContentLoaded', function() {
     console.log('Скрипт вкладок загружен');
     
@@ -275,7 +270,6 @@ document.addEventListener('DOMContentLoaded', function() {
         if (activeContent) {
             activeContent.classList.add('active');
             
-            // Сброс фильтрации на "Все" при переключении вкладок
             const categoryButtons = activeContent.querySelectorAll('.menu-catalog-cat');
             const catalogItems = activeContent.querySelectorAll('.menu-catalog-item');
             
@@ -308,7 +302,6 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-// ФИЛЬТРАЦИЯ ТОВАРОВ ПО КАТЕГОРИЯМ (для каждой вкладки отдельно)
 document.addEventListener('DOMContentLoaded', function() {
     console.log('Фильтр категорий загружен');
     
@@ -359,7 +352,6 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 });
 
-// Загрузка еще товаров (для кнопки "Загрузить еще")
 document.addEventListener('DOMContentLoaded', function() {
     function initLoadMore(container) {
         const loadMoreBtn = container.querySelector('.menu-catalog-loadmore-btn');
@@ -409,7 +401,6 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 
-// Анимация появления при скролле
 document.addEventListener('DOMContentLoaded', function() {
     const animatedElements = document.querySelectorAll('.animate-on-scroll');
     
@@ -431,7 +422,6 @@ document.addEventListener('DOMContentLoaded', function() {
     window.addEventListener('scroll', checkScroll);
 });
 
-// Аккордеон для вакансий (больше не используется, но оставлен на случай)
 document.addEventListener('DOMContentLoaded', function() {
     const accordionItems = document.querySelectorAll('.vacancy-accordion-item');
     
@@ -466,5 +456,3 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 });
-
-
